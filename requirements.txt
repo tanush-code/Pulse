@@ -1,0 +1,9 @@
+Flask
+flask-cors
+google-genai
+pypdf
+gunicorn
+
+numpy
+pandas
+scikit-learn

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.db
+
+node_modules/
+pulse-frontend/node_modules/
+
+.idea/
+.git/
+
+.env
